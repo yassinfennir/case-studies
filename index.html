@@ -1,0 +1,1173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Case Studies | elfennir.com — Web & AI Solutions</title>
+  <meta name="description" content="Real results for real businesses. See how elfennir.com helped Finnish companies grow with professional websites, AI chatbots, and automation.">
+  <meta name="keywords" content="web design Finland, AI chatbot, restaurant website, business website Helsinki, Espoo web developer">
+  <meta property="og:title" content="Client Case Studies | elfennir.com">
+  <meta property="og:description" content="Real results for real businesses in Finland. Professional websites delivered in 48h.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://elfennir.com/case-studies">
+  <link rel="canonical" href="https://elfennir.com/case-studies">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #0a0a0f;
+      --bg-secondary: #12121a;
+      --bg-card: #16161f;
+      --bg-card-hover: #1a1a25;
+      --border: #1e1e2e;
+      --border-accent: #2a2a3e;
+      --text-primary: #f0f0f5;
+      --text-secondary: #9595a8;
+      --text-muted: #6b6b80;
+      --accent: #6c5ce7;
+      --accent-light: #a29bfe;
+      --accent-glow: rgba(108, 92, 231, 0.15);
+      --success: #00d2a0;
+      --success-bg: rgba(0, 210, 160, 0.08);
+      --warning: #ffa502;
+      --gradient-1: linear-gradient(135deg, #6c5ce7, #a29bfe);
+      --gradient-2: linear-gradient(135deg, #00d2a0, #00b894);
+      --shadow-card: 0 4px 24px rgba(0,0,0,0.3);
+      --shadow-hover: 0 8px 40px rgba(108,92,231,0.15);
+      --radius: 16px;
+      --radius-sm: 10px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* --- NAV --- */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(10, 10, 15, 0.85);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 24px;
+    }
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+    .nav-logo {
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: var(--text-primary);
+      text-decoration: none;
+      letter-spacing: -0.5px;
+    }
+    .nav-logo span { color: var(--accent-light); }
+    .nav-links { display: flex; gap: 28px; align-items: center; }
+    .nav-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--text-primary); }
+    .nav-cta {
+      background: var(--gradient-1) !important;
+      color: #fff !important;
+      padding: 8px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.85rem !important;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .nav-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 16px rgba(108,92,231,0.3);
+    }
+    .nav-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--text-primary);
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* --- HERO --- */
+    .hero {
+      padding: 140px 24px 80px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -200px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 800px;
+      height: 800px;
+      background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-accent);
+      padding: 8px 18px;
+      border-radius: 100px;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      margin-bottom: 28px;
+      position: relative;
+    }
+    .hero-badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--success);
+      animation: pulse-dot 2s infinite;
+    }
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      font-weight: 900;
+      letter-spacing: -1.5px;
+      line-height: 1.1;
+      margin-bottom: 20px;
+      position: relative;
+    }
+    .hero h1 .gradient-text {
+      background: var(--gradient-1);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      max-width: 620px;
+      margin: 0 auto 36px;
+      line-height: 1.7;
+    }
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 48px;
+      flex-wrap: wrap;
+      margin-top: 48px;
+    }
+    .hero-stat {
+      text-align: center;
+    }
+    .hero-stat-value {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -1px;
+      background: var(--gradient-2);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-stat-label {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 500;
+    }
+
+    /* --- LANG TOGGLE --- */
+    .lang-toggle {
+      display: flex;
+      justify-content: center;
+      gap: 4px;
+      margin-bottom: 48px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 4px;
+      width: fit-content;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .lang-btn {
+      padding: 8px 20px;
+      border: none;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      background: transparent;
+      color: var(--text-secondary);
+      transition: all 0.2s;
+      font-family: inherit;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    /* --- CASE STUDIES --- */
+    .cases-section {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+    .case-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      margin-bottom: 48px;
+      transition: border-color 0.3s, box-shadow 0.3s;
+    }
+    .case-card:hover {
+      border-color: var(--border-accent);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .case-header {
+      display: flex;
+      align-items: stretch;
+    }
+    .case-visual {
+      flex: 0 0 360px;
+      min-height: 320px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .case-visual-bg {
+      position: absolute;
+      inset: 0;
+      opacity: 0.15;
+    }
+    .case-visual-icon {
+      position: relative;
+      z-index: 1;
+      width: 100px;
+      height: 100px;
+      border-radius: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: #fff;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    }
+    .case-info {
+      flex: 1;
+      padding: 40px;
+    }
+    .case-tag {
+      display: inline-block;
+      padding: 4px 14px;
+      border-radius: 100px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 16px;
+    }
+    .case-name {
+      font-size: 1.8rem;
+      font-weight: 800;
+      letter-spacing: -0.8px;
+      margin-bottom: 4px;
+    }
+    .case-subtitle {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+    .case-metrics {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .case-metric {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px 20px;
+      min-width: 130px;
+    }
+    .case-metric-value {
+      font-size: 1.3rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    .case-metric-label {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-weight: 500;
+    }
+
+    .case-body {
+      padding: 0 40px 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 24px;
+    }
+    .case-section {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 24px;
+    }
+    .case-section-title {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .case-section-title .icon {
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.7rem;
+    }
+    .case-section p,
+    .case-section ul {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+    .case-section ul {
+      list-style: none;
+      padding: 0;
+    }
+    .case-section ul li {
+      padding: 4px 0;
+      padding-left: 16px;
+      position: relative;
+    }
+    .case-section ul li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 12px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-light);
+    }
+
+    .case-quote {
+      padding: 0 40px 40px;
+    }
+    .case-quote-inner {
+      background: var(--accent-glow);
+      border: 1px solid rgba(108, 92, 231, 0.2);
+      border-radius: var(--radius-sm);
+      padding: 24px 28px;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+    .case-quote-mark {
+      font-size: 2.5rem;
+      line-height: 1;
+      color: var(--accent-light);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .case-quote-text {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      font-style: italic;
+      line-height: 1.7;
+    }
+    .case-quote-author {
+      font-style: normal;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-top: 8px;
+      display: block;
+      font-size: 0.85rem;
+    }
+
+    .case-footer {
+      padding: 0 40px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .case-tech {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .case-tech-tag {
+      padding: 5px 12px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+    .case-link {
+      color: var(--accent-light);
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: gap 0.2s;
+    }
+    .case-link:hover { gap: 10px; }
+    .case-link svg { width: 16px; height: 16px; }
+
+    /* Color themes per case */
+    .case-nordic .case-visual-bg { background: linear-gradient(135deg, #0984e3, #74b9ff); }
+    .case-nordic .case-visual-icon { background: linear-gradient(135deg, #0984e3, #74b9ff); }
+    .case-nordic .case-tag { background: rgba(9, 132, 227, 0.12); color: #74b9ff; }
+    .case-nordic .case-metric-value { color: #74b9ff; }
+    .case-nordic .case-section-title .icon { background: rgba(9, 132, 227, 0.15); color: #74b9ff; }
+
+    .case-kazumi .case-visual-bg { background: linear-gradient(135deg, #e17055, #fab1a0); }
+    .case-kazumi .case-visual-icon { background: linear-gradient(135deg, #e17055, #fab1a0); }
+    .case-kazumi .case-tag { background: rgba(225, 112, 85, 0.12); color: #fab1a0; }
+    .case-kazumi .case-metric-value { color: #fab1a0; }
+    .case-kazumi .case-section-title .icon { background: rgba(225, 112, 85, 0.15); color: #fab1a0; }
+
+    .case-hafix .case-visual-bg { background: linear-gradient(135deg, #fdcb6e, #f9ca24); }
+    .case-hafix .case-visual-icon { background: linear-gradient(135deg, #fdcb6e, #f9ca24); }
+    .case-hafix .case-tag { background: rgba(253, 203, 110, 0.12); color: #fdcb6e; }
+    .case-hafix .case-metric-value { color: #fdcb6e; }
+    .case-hafix .case-section-title .icon { background: rgba(253, 203, 110, 0.15); color: #fdcb6e; }
+
+    .case-fudis .case-visual-bg { background: linear-gradient(135deg, #00b894, #55efc4); }
+    .case-fudis .case-visual-icon { background: linear-gradient(135deg, #00b894, #55efc4); }
+    .case-fudis .case-tag { background: rgba(0, 184, 148, 0.12); color: #55efc4; }
+    .case-fudis .case-metric-value { color: #55efc4; }
+    .case-fudis .case-section-title .icon { background: rgba(0, 184, 148, 0.15); color: #55efc4; }
+
+    /* --- CTA SECTION --- */
+    .cta-section {
+      max-width: 800px;
+      margin: 0 auto 80px;
+      padding: 0 24px;
+    }
+    .cta-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius);
+      padding: 56px 48px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-card::before {
+      content: '';
+      position: absolute;
+      top: -100px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .cta-card h2 {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -1px;
+      margin-bottom: 8px;
+      position: relative;
+    }
+    .cta-subtitle {
+      font-size: 1.15rem;
+      color: var(--text-secondary);
+      margin-bottom: 32px;
+      position: relative;
+    }
+    .cta-buttons {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+      position: relative;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gradient-1);
+      color: #fff;
+      padding: 14px 32px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      font-family: inherit;
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(108, 92, 231, 0.35);
+    }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-secondary);
+      color: var(--text-primary);
+      padding: 14px 32px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border-accent);
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      background: var(--bg-card-hover);
+    }
+    .cta-trust {
+      margin-top: 24px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      position: relative;
+    }
+
+    /* --- FOOTER --- */
+    .footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 24px;
+      text-align: center;
+    }
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .footer p {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+    .footer a {
+      color: var(--accent-light);
+      text-decoration: none;
+    }
+    .footer a:hover { text-decoration: underline; }
+
+    /* --- RESPONSIVE --- */
+    @media (max-width: 900px) {
+      .case-header { flex-direction: column; }
+      .case-visual {
+        flex: none;
+        min-height: 180px;
+      }
+      .case-body {
+        grid-template-columns: 1fr;
+        padding: 0 24px 24px;
+      }
+      .case-info { padding: 24px; }
+      .case-quote { padding: 0 24px 24px; }
+      .case-footer { padding: 0 24px 24px; }
+      .hero-stats { gap: 28px; }
+    }
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .nav-menu-btn { display: block; }
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        background: var(--bg-primary);
+        border-bottom: 1px solid var(--border);
+        padding: 20px 24px;
+        gap: 16px;
+      }
+      .case-metrics { flex-direction: column; }
+      .case-metric { min-width: auto; }
+      .cta-card { padding: 40px 24px; }
+    }
+
+    /* --- HIDDEN LANG --- */
+    [data-lang="fi"] { display: none; }
+    body.lang-fi [data-lang="fi"] { display: initial; }
+    body.lang-fi [data-lang="en"] { display: none; }
+    body.lang-fi .case-section [data-lang="fi"],
+    body.lang-fi .case-quote-inner [data-lang="fi"] { display: block; }
+    body.lang-fi .case-section [data-lang="en"],
+    body.lang-fi .case-quote-inner [data-lang="en"] { display: none; }
+    [data-lang="fi"].case-section,
+    [data-lang="en"].case-section { display: block; }
+    body.lang-fi [data-lang="fi"].case-section { display: block; }
+    body.lang-fi [data-lang="en"].case-section { display: block; }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="https://elfennir.com" class="nav-logo">el<span>fennir</span>.com</a>
+      <div class="nav-links" id="navLinks">
+        <a href="https://elfennir.com">Home</a>
+        <a href="https://elfennir.com/#services">Services</a>
+        <a href="https://elfennir.com/case-studies">Case Studies</a>
+        <a href="https://elfennir.com/pricing-calculator" class="nav-cta">Get a Quote</a>
+      </div>
+      <button class="nav-menu-btn" onclick="document.getElementById('navLinks').classList.toggle('open')" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      <span data-lang="en">Real Results for Real Businesses</span>
+      <span data-lang="fi">Todellisia tuloksia oikeille yrityksille</span>
+    </div>
+    <h1>
+      <span data-lang="en">Client <span class="gradient-text">Case Studies</span></span>
+      <span data-lang="fi">Asiakkaiden <span class="gradient-text">menestystarinat</span></span>
+    </h1>
+    <p>
+      <span data-lang="en">Every project we deliver is built to generate results. Here's how we helped Finnish businesses grow their online presence and revenue.</span>
+      <span data-lang="fi">Jokainen projektimme on rakennettu tuottamaan tuloksia. Katso miten autoimme suomalaisia yrityksia kasvattamaan verkkonakyyvyytta ja liikevaihtoa.</span>
+    </p>
+
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-value">48h</div>
+        <div class="hero-stat-label" data-lang="en">Avg. Delivery</div>
+        <div class="hero-stat-label" data-lang="fi">Keskim. toimitus</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-value">100%</div>
+        <div class="hero-stat-label" data-lang="en">Client Satisfaction</div>
+        <div class="hero-stat-label" data-lang="fi">Asiakastyytyv.</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-value">5+</div>
+        <div class="hero-stat-label" data-lang="en">Businesses Served</div>
+        <div class="hero-stat-label" data-lang="fi">Palveltua yrityst&auml;</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-value">&euro;399</div>
+        <div class="hero-stat-label" data-lang="en">Starting Price</div>
+        <div class="hero-stat-label" data-lang="fi">Alkaen</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANGUAGE TOGGLE -->
+  <div class="lang-toggle">
+    <button class="lang-btn active" onclick="setLang('en')">English</button>
+    <button class="lang-btn" onclick="setLang('fi')">Suomi</button>
+  </div>
+
+  <!-- CASE STUDIES -->
+  <section class="cases-section">
+
+    <!-- === NORDIC GLOBE === -->
+    <article class="case-card case-nordic">
+      <div class="case-header">
+        <div class="case-visual">
+          <div class="case-visual-bg"></div>
+          <div class="case-visual-icon">NG</div>
+        </div>
+        <div class="case-info">
+          <span class="case-tag">B2B Cleaning Services</span>
+          <h2 class="case-name">Nordic Globe</h2>
+          <p class="case-subtitle">
+            <span data-lang="en">Professional cleaning company &mdash; Helsinki, Finland</span>
+            <span data-lang="fi">Ammattimainen siivousyritys &mdash; Helsinki, Suomi</span>
+          </p>
+          <div class="case-metrics">
+            <div class="case-metric">
+              <div class="case-metric-value">&euro;399/mo</div>
+              <div class="case-metric-label" data-lang="en">Recurring</div>
+              <div class="case-metric-label" data-lang="fi">Kuukausittain</div>
+            </div>
+            <div class="case-metric">
+              <div class="case-metric-value">72h</div>
+              <div class="case-metric-label" data-lang="en">Delivered in</div>
+              <div class="case-metric-label" data-lang="fi">Toimitettu</div>
+            </div>
+            <div class="case-metric">
+              <div class="case-metric-value">+85%</div>
+              <div class="case-metric-label" data-lang="en">Web Inquiries</div>
+              <div class="case-metric-label" data-lang="fi">Verkkoyhteydenotot</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="case-body">
+        <div class="case-section">
+          <div class="case-section-title">
+            <span class="icon" style="background:rgba(9,132,227,0.15);color:#74b9ff;">!</span>
+            <span data-lang="en">Challenge</span>
+            <span data-lang="fi">Haaste</span>
+          </div>
+          <p>
+            <span data-lang="en">Nordic Globe needed a professional website to attract B2B cleaning contracts in the Helsinki metropolitan area. Their existing online presence was limited to a basic social media page, making it difficult to compete for corporate clients.</span>
+            <span data-lang="fi">Nordic Globe tarvitsi ammattimaisen verkkosivuston houkutellakseen B2B-siivousasiakkaita Helsingin seudulla. Nykyinen verkkon&auml;kyvyys rajoittui perus some-sivuun, mik&auml; vaikeutti kilpailua yritysasiakkaista.</span>
+          </p>
+        </div>
+        <div class="case-section">
+          <div class="case-section-title">
+            <span class="icon" style="background:rgba(9,132,227,0.15);color:#74b9ff;">&#10003;</span>
+            <span data-lang="en">Solution</span>
+            <span data-lang="fi">Ratkaisu</span>
+          </div>
+          <ul>
+            <li><span data-lang="en">Modern responsive website with service catalog</span><span data-lang="fi">Moderni responsiivinen sivusto palvelukatalogilla</span></li>
+            <li><span data-lang="en">Professional contact forms with lead capture</span><span data-lang="fi">Ammattimaiset yhteydenottolomakkeet</span></li>
+            <li><span data-lang="en">SEO optimization for Helsinki cleaning keywords</span><span data-lang="fi">SEO-optimointi Helsingin siivous-avainsanoille</span></li>
+            <li><span data-lang="en">Google Business Profile integration</span><span data-lang="fi">Google Business Profile -integraatio</span></li>
+          </ul>
+        </div>
+        <div class="case-section">
+          <div class="case-section-title">
+            <span class="icon" style="background:rgba(9,132,227,0.15);color:#74b9ff;">&#9650;</span>
+            <span data-lang="en">Results</span>
+            <span data-lang="fi">Tulokset</span>
+          </div>
+          <ul>
+            <li><span data-lang="en">Professional online presence attracting B2B clients</span><span data-lang="fi">Ammattimainen verkkon&auml;kyvyys B2B-asiakkaille</span></li>
+            <li><span data-lang="en">Recurring monthly contract secured</span><span data-lang="fi">Kuukausittainen sopimus solmittu</span></li>
+            <li><span data-lang="en">85% increase in web-based inquiries</span><span data-lang="fi">85% kasvu verkkoyhteydenotoissa</span></li>
+            <li><span data-lang="en">Top 5 local search ranking for target keywords</span><span data-lang="fi">Top 5 paikallisissa hakutuloksissa</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="case-quote">
+        <div class="case-quote-inner">
+          <span class="case-quote-mark">&ldquo;</span>
+          <div>
+            <p class="case-quote-text">
+              <span data-lang="en">elfennir.com delivered a website that completely transformed how our clients see us. We now get consistent inquiries directly through our site. Worth every euro.</span>
+              <span data-lang="fi">elfennir.com toimitti verkkosivuston, joka muutti t&auml;ysin asiakkaidemme k&auml;sityst&auml; meist&auml;. Saamme nyt s&auml;&auml;nn&ouml;llisesti yhteydenottoja sivustomme kautta. Jokainen euro on sen arvoinen.</span>
+            </p>
+            <span class="case-quote-author">&mdash; Nordic Globe, Helsinki</span>
+          </div>
+        </div>
+      </div>
+      <div class="case-footer">
+        <div class="case-tech">
+          <span class="case-tech-tag">React</span>
+          <span class="case-tech-tag">Tailwind CSS</span>
+          <span class="case-tech-tag">SEO</span>
+          <span class="case-tech-tag">Vercel</span>
+          <span class="case-tech-tag">Contact Forms</span>
+        </div>
+        <a href="https://elfennir.com" class="case-link" target="_blank">
+          <span data-lang="en">View project</span>
+          <span data-lang="fi">Katso projekti</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+      </div>
+    </article>
+
+    <!-- === KAZUMI === -->
+    <article class="case-card case-kazumi">
+      <div class="case-header">
+        <div class="case-visual">
+          <div class="case-visual-bg"></div>
+          <div class="case-visual-icon">K</div>
+        </div>
+        <div class="case-info">
+          <span class="case-tag">Restaurant</span>
+          <h2 class="case-name">Kazumi</h2>
+          <p class="case-subtitle">
+            <span data-lang="en">Sushi restaurant &mdash; Espoo, Finland</span>
+            <span data-lang="fi">Sushi-ravintola &mdash; Espoo, Suomi</span>
+          </p>
+          <div class="case-metrics">
+            <div class="case-metric">
+              <div class="case-metric-value">&euro;499</div>
+              <div class="case-metric-label" data-lang="en">Project Value</div>
+              <div class="case-metric-label" data-lang="fi">Projektin arvo</div>
+            </div>
+            <div class="case-metric">
+              <div class="case-metric-value">48h</div>
+              <div class="case-metric-label" data-lang="en">Live in</div>
+              <div class="case-metric-label" data-lang="fi">Live-tilassa</div>
+            </div>
+            <div class="case-metric">
+              <div class="case-metric-value">Google</div>
+              <div class="case-metric-label" data-lang="en">Maps Visible</div>
+              <div class="case-metric-label" data-lang="fi">Karttan&auml;kyvyys</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="case-body">
+        <div class="case-section">
+          <div class="case-section-title">
+            <span class="icon">!</span>
+            <span data-lang="en">Challenge</span>
+            <span data-lang="fi">Haaste</span>
+          </div>
+          <p>
+            <span data-lang="en">Kazumi was a newly opened sushi restaurant in Espoo that needed to establish online visibility fast. Without a website, potential customers couldn't find menu details, hours, or location&mdash;losing business to competitors with established online presence.</span>
+            <span data-lang="fi">Kazumi oli juuri avattu sushi-ravintola Espoossa, joka tarvitsi nopean verkkon&auml;kyvyyden. Ilman verkkosivustoa asiakkaat eiv&auml;t l&ouml;yt&auml;neet ruokalistaa, aukioloaikoja tai sijaintia&mdash;liiketoiminta meni kilpailijoille.</span>
+          </p>
+        </div>
+        <div class="case-section">
+          <div class="case-section-title">
+            <span class="icon">&#10003;</span>
+            <span data-lang="en">Solution</span>
+            <span data-lang="fi">Ratkaisu</span>
+          </div>
+          <ul>
+            <li><span data-lang="en">Full restaurant website with visual menu display</span><span data-lang="fi">T&auml;ydellinen ravintolasivusto visuaalisella ruokalistalla</span></li>
+            <li><span data-lang="en">Opening hours, location map, and contact info</span><span data-lang="fi">Aukioloajat, sijaintikartta ja yhteystiedot</span></li>
+            <li><span data-lang="en">Online reservation integration</span><span data-lang="fi">Online-varausj&auml;rjestelm&auml;n integraatio</span></li>
+            <li><span data-lang="en">Google Maps and local SEO optimization</span><span data-lang="fi">Google Maps ja paikallinen SEO-optimointi</span></li>
+          </ul>
+        </div>
+        <div class="case-section">
+          <div class="case-section-title">
+            <span class="icon">&#9650;</span>
+            <span data-lang="en">Results</span>
+            <span data-lang="fi">Tulokset</span>
+          </div>
+          <ul>
+            <li><span data-lang="en">Website live in 48 hours from first contact</span><span data-lang="fi">Sivusto julkaistu 48 tunnissa ensimm&auml;isest&auml; yhteydenotosta</span></li>
+            <li><span data-lang="en">Visible on Google Maps for Espoo sushi searches</span><span data-lang="fi">N&auml;kyviss&auml; Google Mapsissa Espoon sushi-hauilla</span></li>
+            <li><span data-lang="en">Customers can now find menu and reserve online</span><span data-lang="fi">Asiakkaat l&ouml;yt&auml;v&auml;t ruokalistan ja voivat varata netiss&auml;</span></li>
+            <li><span data-lang="en">Professional brand image from day one</span><span data-lang="fi">Ammattimainen br&auml;ndi-imago ensimm&auml;isest&auml; p&auml;iv&auml;st&auml;</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="case-quote">
+        <div class="case-quote-inner">
+          <span class="case-quote-mark">&ldquo;</span>
+          <div>
+            <p class="case-quote-text">
+              <span data-lang="en">We opened our doors and within 2 days we had a beautiful website. Customers started finding us on Google right away. The speed and quality were incredible.</span>
+              <span data-lang="fi">Avasimme ovemme ja kahdessa p&auml;iv&auml;ss&auml; meill&auml; oli upea verkkosivusto. Asiakkaat l&ouml;ysiv&auml;t meid&auml;t heti Googlesta. Nopeus ja laatu olivat uskomattomia.</span>
+            </p>
+            <span class="case-quote-author">&mdash; Kazumi, Espoo</span>
+          </div>
+        </div>
+      </div>
+      <div class="case-footer">
+        <div class="case-tech">
+          <span class="case-tech-tag">React</span>
+          <span class="case-tech-tag">Tailwind CSS</span>
+          <span class="case-tech-tag">Google Maps</span>
+          <span class="case-tech-tag">Local SEO</span>
+          <span class="case-tech-tag">Vercel</span>
+        </div>
+        <a href="https://elfennir.com" class="case-link" target="_blank">
+          <span data-lang="en">View project</span>
+          <span data-lang="fi">Katso projekti</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+      </div>
+    </article>
+
+    <!-- === HA-FIX OY === -->
+    <article class="case-card case-hafix">
+      <div class="case-header">
+        <div class="case-visual">
+          <div class="case-visual-bg"></div>
+          <div class="case-visual-icon">HF</div>
+        </div>
+        <div class="case-info">
+          <span class="case-tag">Construction</span>
+          <h2 class="case-name">Ha-Fix Oy</h2>
+          <p class="case-subtitle">
+            <span data-lang="en">Construction &amp; renovation company &mdash; Finland</span>
+            <span data-lang="fi">Rakennus- ja remonttiyritys &mdash; Suomi</span>
+          </p>
+          <div class="case-metrics">
+            <div class="case-metric">
+              <div class="case-metric-value">&euro;799</div>
+              <div class="case-metric-label" data-lang="en">Project Value</div>
+              <div class="case-metric-label" data-lang="fi">Projektin arvo</div>
+            </div>
+            <div class="case-metric">
+              <div class="case-metric-value">+120%</div>
+              <div class="case-metric-label" data-lang="en">Credibility Boost</div>
+              <div class="case-metric-label" data-lang="fi">Uskottavuus</div>
+            </div>
+            <div class="case-metric">
+              <div class="case-metric-value">SEO</div>
+              <div class="case-metric-label" data-lang="en">Optimized</div>
+              <div class="case-metric-label" data-lang="fi">Optimoitu</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="case-body">
+        <div class="case-section">
+          <div class="case-section-title">
+            <span class="icon">!</span>
+            <span data-lang="en">Challenge</span>
+            <span data-lang="fi">Haaste</span>
+          </div>
+          <p>
+            <span data-lang="en">Ha-Fix Oy is an established construction and renovation company with zero web presence. In Finland's construction market, potential clients research companies online before making contact. Without a website, Ha-Fix was invisible to a growing segment of customers.</span>
+            <span data-lang="fi">Ha-Fix Oy on vakiintunut rakennus- ja remonttiyritys ilman verkkon&auml;kyvyytt&auml;. Suomen rakennusmarkkinoilla potentiaaliset asiakkaat tutkivat yrityksi&auml; verkossa ennen yhteydenottoa. Ilman verkkosivustoa Ha-Fix oli n&auml;kym&auml;t&ouml;n kasvavalle asiakaskunnalle.</span>
+          </p>
+        </div>
+        <div class="case-section">
+          <div class="case-section-title">
+            <span class="icon">&#10003;</span>
+            <span data-lang="en">Solution</span>
+            <span data-lang="fi">Ratkaisu</span>
+          </div>
+          <ul>
+            <li><span data-lang="en">Professional website showcasing services and expertise</span><span data-lang="fi">Ammattimainen sivusto palveluiden ja osaamisen esittelyyn</span></li>
+            <li><span data-lang="en">Project portfolio with before/after galleries</span><span data-lang="fi">Projektisalkku ennen/j&auml;lkeen-gallerioilla</span></li>
+            <li><span data-lang="en">Contact forms for quote requests</span><span data-lang="fi">Yhteydenottolomakkeet tarjouspyynt&ouml;ihin</span></li>
+            <li><span data-lang="en">SEO for construction keywords in Finnish</span><span data-lang="fi">SEO-optimointi rakennusalan avainsanoille</span></li>
+          </ul>
+        </div>
+        <div class="case-section">
+          <div class="case-section-title">
+            <span class="icon">&#9650;</span>
+            <span data-lang="en">Results</span>
+            <span data-lang="fi">Tulokset</span>
+          </div>
+          <ul>
+            <li><span data-lang="en">Professional credibility established online</span><span data-lang="fi">Ammattimainen uskottavuus rakennettu verkkoon</span></li>
+            <li><span data-lang="en">New client inquiries through the website</span><span data-lang="fi">Uusia asiakasyhteydenottoja sivuston kautta</span></li>
+            <li><span data-lang="en">Portfolio showcases completed projects</span><span data-lang="fi">Portfolio esittelee valmiita projekteja</span></li>
+            <li><span data-lang="en">Foundation for ongoing digital marketing</span><span data-lang="fi">Pohja jatkuvalle digitaaliselle markkinoinnille</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="case-quote">
+        <div class="case-quote-inner">
+          <span class="case-quote-mark">&ldquo;</span>
+          <div>
+            <p class="case-quote-text">
+              <span data-lang="en">We had been relying on word of mouth for years. Now clients find us online, see our portfolio, and contact us directly. It's like having a salesperson working 24/7.</span>
+              <span data-lang="fi">Olimme luottaneet puskaradioon vuosia. Nyt asiakkaat l&ouml;yt&auml;v&auml;t meid&auml;t verkosta, n&auml;kev&auml;t portfoliomme ja ottavat yhteytt&auml; suoraan. Se on kuin 24/7 ty&ouml;skentelev&auml; myyntimiehemme.</span>
+            </p>
+            <span class="case-quote-author">&mdash; Ha-Fix Oy</span>
+          </div>
+        </div>
+      </div>
+      <div class="case-footer">
+        <div class="case-tech">
+          <span class="case-tech-tag">React</span>
+          <span class="case-tech-tag">Tailwind CSS</span>
+          <span class="case-tech-tag">Portfolio Gallery</span>
+          <span class="case-tech-tag">SEO</span>
+          <span class="case-tech-tag">Netlify</span>
+        </div>
+        <a href="https://elfennir.com" class="case-link" target="_blank">
+          <span data-lang="en">View project</span>
+          <span data-lang="fi">Katso projekti</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+      </div>
+    </article>
+
+    <!-- === FUDIS HOUSE === -->
+    <article class="case-card case-fudis">
+      <div class="case-header">
+        <div class="case-visual">
+          <div class="case-visual-bg"></div>
+          <div class="case-visual-icon">FH</div>
+        </div>
+        <div class="case-info">
+          <span class="case-tag">Food &amp; Restaurant</span>
+          <h2 class="case-name">Fudis House</h2>
+          <p class="case-subtitle">
+            <span data-lang="en">Pizza &amp; Kebab restaurant &mdash; Tuomarila, Espoo</span>
+            <span data-lang="fi">Pizza &amp; Kebab -ravintola &mdash; Tuomarila, Espoo</span>
+          </p>
+          <div class="case-metrics">
+            <div class="case-metric">
+              <div class="case-metric-value">Local</div>
+              <div class="case-metric-label" data-lang="en">SEO Boost</div>
+              <div class="case-metric-label" data-lang="fi">SEO-parannus</div>
+            </div>
+            <div class="case-metric">
+              <div class="case-metric-value">+60%</div>
+              <div class="case-metric-label" data-lang="en">Search Visibility</div>
+              <div class="case-metric-label" data-lang="fi">Hakunakyyvyys</div>
+            </div>
+            <div class="case-metric">
+              <div class="case-metric-value">Mobile</div>
+              <div class="case-metric-label" data-lang="en">Optimized</div>
+              <div class="case-metric-label" data-lang="fi">Optimoitu</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="case-body">
+        <div class="case-section">
+          <div class="case-section-title">
+            <span class="icon">!</span>
+            <span data-lang="en">Challenge</span>
+            <span data-lang="fi">Haaste</span>
+          </div>
+          <p>
+            <span data-lang="en">Fudis House, a local pizza and kebab restaurant in Tuomarila, was competing against chain restaurants with massive marketing budgets and polished online presence. Without a proper website, they were losing local customers to competitors who ranked higher in search results.</span>
+            <span data-lang="fi">Fudis House, paikallinen pizza- ja kebab-ravintola Tuomarilassa, kilpaili ketjuravintoloita vastaan, joilla oli valtavat markkinointibudjetit. Ilman kunnollista verkkosivustoa he menettiv&auml;t paikallisia asiakkaita kilpailijoille.</span>
+          </p>
+        </div>
+        <div class="case-section">
+          <div class="case-section-title">
+            <span class="icon">&#10003;</span>
+            <span data-lang="en">Solution</span>
+            <span data-lang="fi">Ratkaisu</span>
+          </div>
+          <ul>
+            <li><span data-lang="en">Fast, mobile-first website with full menu display</span><span data-lang="fi">Nopea, mobiilioptimaalinen sivusto t&auml;ydell&auml; ruokalistalla</span></li>
+            <li><span data-lang="en">Ordering information and delivery details</span><span data-lang="fi">Tilaustiedot ja toimituskuvaukset</span></li>
+            <li><span data-lang="en">Location optimization for Tuomarila/Espoo area</span><span data-lang="fi">Sijaintioptiomointi Tuomarila/Espoo-alueelle</span></li>
+            <li><span data-lang="en">Schema markup for restaurant rich snippets</span><span data-lang="fi">Schema-merkinn&auml;t ravintolan rich snippet -tuloksiin</span></li>
+          </ul>
+        </div>
+        <div class="case-section">
+          <div class="case-section-title">
+            <span class="icon">&#9650;</span>
+            <span data-lang="en">Results</span>
+            <span data-lang="fi">Tulokset</span>
+          </div>
+          <ul>
+            <li><span data-lang="en">60% improvement in local search visibility</span><span data-lang="fi">60% parannus paikallisessa hakunakyyvyydess&auml;</span></li>
+            <li><span data-lang="en">Competing with chain restaurants online</span><span data-lang="fi">Kilpailukykyinen ketjuravintoloiden kanssa verkossa</span></li>
+            <li><span data-lang="en">Mobile customers find menu and location instantly</span><span data-lang="fi">Mobiiliasiakkaat l&ouml;yt&auml;v&auml;t ruokalistan ja sijainnin heti</span></li>
+            <li><span data-lang="en">Professional image that matches food quality</span><span data-lang="fi">Ammattimainen imago, joka vastaa ruoan laatua</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="case-quote">
+        <div class="case-quote-inner">
+          <span class="case-quote-mark">&ldquo;</span>
+          <div>
+            <p class="case-quote-text">
+              <span data-lang="en">Before, people only found us if they walked past. Now they search 'pizza near me' and we show up. Our online orders have grown significantly since the website launched.</span>
+              <span data-lang="fi">Ennen meid&auml;t l&ouml;ysi vain k&auml;velem&auml;ll&auml; ohi. Nyt ihmiset hakevat 'pizza l&auml;hell&auml;' ja me n&auml;ymme. Verkkotilauksemme ovat kasvaneet merkitt&auml;v&auml;sti sivuston julkaisun j&auml;lkeen.</span>
+            </p>
+            <span class="case-quote-author">&mdash; Fudis House, Tuomarila</span>
+          </div>
+        </div>
+      </div>
+      <div class="case-footer">
+        <div class="case-tech">
+          <span class="case-tech-tag">React</span>
+          <span class="case-tech-tag">Tailwind CSS</span>
+          <span class="case-tech-tag">Local SEO</span>
+          <span class="case-tech-tag">Schema Markup</span>
+          <span class="case-tech-tag">Mobile-First</span>
+        </div>
+        <a href="https://fudishouse.com" class="case-link" target="_blank">
+          <span data-lang="en">View project</span>
+          <span data-lang="fi">Katso projekti</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section">
+    <div class="cta-card">
+      <h2>
+        <span data-lang="en">Want Similar Results?</span>
+        <span data-lang="fi">Haluatko samanlaisia tuloksia?</span>
+      </h2>
+      <p class="cta-subtitle">
+        <span data-lang="en">Your competitors are online. Your customers are searching. Let's build your digital presence in 48 hours.</span>
+        <span data-lang="fi">Kilpailijasi ovat verkossa. Asiakkaasi hakevat. Rakennetaan digitaalinen l&auml;sn&auml;olosi 48 tunnissa.</span>
+      </p>
+      <div class="cta-buttons">
+        <a href="https://elfennir.com/pricing-calculator" class="btn-primary">
+          <span data-lang="en">Calculate Your Price</span>
+          <span data-lang="fi">Laske hintasi</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="mailto:yassin@elfennir.com?subject=Website%20inquiry" class="btn-secondary">
+          <span data-lang="en">Contact Us</span>
+          <span data-lang="fi">Ota yhteytt&auml;</span>
+        </a>
+      </div>
+      <p class="cta-trust">
+        <span data-lang="en">Starting from &euro;399 &middot; 48h delivery &middot; No hidden fees</span>
+        <span data-lang="fi">Alkaen 399&euro; &middot; 48h toimitus &middot; Ei piilokustannuksia</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>
+        &copy; 2026 <a href="https://elfennir.com">elfennir.com</a> &middot; Web &amp; AI Solutions &middot; Espoo, Finland
+      </p>
+    </div>
+  </footer>
+
+  <!-- LANGUAGE SWITCHER SCRIPT -->
+  <script>
+    function setLang(lang) {
+      const buttons = document.querySelectorAll('.lang-btn');
+      buttons.forEach(function(btn) { btn.classList.remove('active'); });
+      if (lang === 'fi') {
+        document.body.classList.add('lang-fi');
+        buttons[1].classList.add('active');
+      } else {
+        document.body.classList.remove('lang-fi');
+        buttons[0].classList.add('active');
+      }
+      localStorage.setItem('elfennir-lang', lang);
+    }
+    (function() {
+      var saved = localStorage.getItem('elfennir-lang');
+      if (saved === 'fi') { setLang('fi'); }
+    })();
+  </script>
+
+</body>
+</html>
